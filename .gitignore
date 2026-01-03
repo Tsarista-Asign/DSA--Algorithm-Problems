@@ -1,15 +1,11 @@
-__pycache__/
+.cursor
+.idea
 
-.cursor/
-.vscode/
-.idea/
+.venv
+.env
 
-.venv/
-venv/
-data/
+build
 
 *.db
 *.sqlite
 *.pyc
-
-.env
